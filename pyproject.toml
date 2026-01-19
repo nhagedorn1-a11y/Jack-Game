@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "happy_puppet"
+version = "0.1.0"
+description = "Happy Puppet horror game engine for Jupyter and desktop ports."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "pydantic>=1.10",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7.4"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["happy_puppet*"]
